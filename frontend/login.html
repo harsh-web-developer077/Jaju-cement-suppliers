@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer Account | Jaju Cement Suppliers</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="header"></div>
+<main class="auth">
+<section class="panel">
+<p class="eyebrow">JAJU CEMENT SUPPLIERS</p>
+<div style="display:flex;gap:10px;margin-bottom:22px">
+<button type="button" id="showLogin" class="btn primary">Sign In</button>
+<button type="button" id="showRegister" class="btn quiet">Create Account</button>
+</div>
+
+<form id="loginForm">
+<h1>Welcome Back</h1>
+<label>Email</label>
+<input name="email" type="email" autocomplete="email" required>
+<label>Password</label>
+<input name="password" type="password" autocomplete="current-password" required>
+<button class="btn primary" type="submit">Sign In</button>
+</form>
+
+<form id="registerForm" hidden>
+<h1>Create Account</h1>
+<label>Full Name</label>
+<input name="name" minlength="2" maxlength="80" required>
+<label>Email</label>
+<input name="email" type="email" required>
+<label>Password</label>
+<input name="password" type="password" minlength="8" maxlength="128" required>
+<small>Minimum 8 characters. Email OTP is not required.</small>
+<button class="btn primary" type="submit">Create Account</button>
+</form>
+
+<p id="msg" role="status" aria-live="polite"></p>
+</section>
+</main>
+<div id="footer"></div>
+<script src="/js/app.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

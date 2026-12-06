@@ -3,4 +3,7 @@ Allow: /
 Disallow: /admin.html
 Disallow: /checkout.html
 Disallow: /orders.html
+Disallow: /login.html
+Disallow: /verify-otp.html
+
 Sitemap: https://jsc-77.onrender.com/sitemap.xml
